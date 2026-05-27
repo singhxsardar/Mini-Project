@@ -1,2 +1,2 @@
 # Mini-Project
-Mini Project
+This is my Mini Project
